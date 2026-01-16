@@ -1,9 +1,9 @@
-const cacheName = "DefaultCompany-Loto-1.0.1";
+const cacheName = "DefaultCompany-Loto-1.0.2";
 const contentToCache = [
-    "Build/cd4432d9a79f3322f639d8db7577a264.loader.js",
-    "Build/87bedb0fcb4f38b10c7162f9c0cd06a2.framework.js.gz",
-    "Build/901058baa7008b3210ee6196b9699944.data.gz",
-    "Build/f2a5642441f3d5d7b565903e3ec07ec1.wasm.gz",
+    "Build/058ce3e2c6d8fe5d48ec6ef6c1ac7925.loader.js",
+    "Build/87bedb0fcb4f38b10c7162f9c0cd06a2.framework.js.unityweb",
+    "Build/9f668f70e0776a8e628c95c491621c43.data.unityweb",
+    "Build/f2a5642441f3d5d7b565903e3ec07ec1.wasm.unityweb",
     "TemplateData/style.css"
 
 ];

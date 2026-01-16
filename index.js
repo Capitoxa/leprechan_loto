@@ -39,15 +39,15 @@ window.addEventListener("load", function () {
   }
 
   var buildUrl = "Build";
-  var loaderUrl = buildUrl + "/cd4432d9a79f3322f639d8db7577a264.loader.js";
+  var loaderUrl = buildUrl + "/058ce3e2c6d8fe5d48ec6ef6c1ac7925.loader.js";
   var config = {
-    dataUrl: buildUrl + "/901058baa7008b3210ee6196b9699944.data.gz",
-    frameworkUrl: buildUrl + "/87bedb0fcb4f38b10c7162f9c0cd06a2.framework.js.gz",
-    codeUrl: buildUrl + "/f2a5642441f3d5d7b565903e3ec07ec1.wasm.gz",
+    dataUrl: buildUrl + "/9f668f70e0776a8e628c95c491621c43.data.unityweb",
+    frameworkUrl: buildUrl + "/87bedb0fcb4f38b10c7162f9c0cd06a2.framework.js.unityweb",
+    codeUrl: buildUrl + "/f2a5642441f3d5d7b565903e3ec07ec1.wasm.unityweb",
     streamingAssetsUrl: "StreamingAssets",
     companyName: "DefaultCompany",
     productName: "Loto",
-    productVersion: "1.0.1",
+    productVersion: "1.0.2",
     showBanner: unityShowBanner,
   };
 
